@@ -1,0 +1,29 @@
+/* Saltbell Cove page shell: the canvas is the game, centred on deep water. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(120% 120% at 50% 0%, #1d4a66 0%, #0a2c44 55%, #061e30 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+  padding: 10px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(232, 178, 74, 0.35);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
